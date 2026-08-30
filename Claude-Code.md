@@ -16,6 +16,8 @@ CLI + Skills をインストールする。
 npx ctx7 --help
 ```
 
+- [upstash/context7: Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors](https://github.com/upstash/context7)
+
 ### natural-japanese
 
 自然な日本語に直すスキル
