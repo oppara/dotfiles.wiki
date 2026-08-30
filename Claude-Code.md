@@ -1,6 +1,24 @@
 
 ## skills
 
+### ax 
+
+Web ページを取得、確認、抽出するスキル
+
+ax をインストール
+```
+curl -fsSL https://ax.yusuke.run/install | sh
+```
+
+スキルに追加
+```
+npx skills add yusukebe/ax -g -a claude-code
+```
+
+- [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
+- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
+
+
 ### japanese-tech-writing
 
 日本語の質を上げるスキル
