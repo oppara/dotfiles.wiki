@@ -1,6 +1,40 @@
 
 ## skills
 
+### context7
+
+新しいドキュメントを参照させるためのスキル
+
+```
+npx ctx7 setup
+```
+
+CLI + Skills をインストールする。
+
+ヘルプ
+```
+npx ctx7 --help
+```
+
+### natural-japanese
+
+自然な日本語に直すスキル
+
+```
+/plugin marketplace add coji/natural-japanese
+/plugin install natural-japanese@natural-japanese
+```
+
+or
+
+```
+npx skills add coji/natural-japanese -g -a claude-code
+```
+
+- [AI臭は語彙よりリズムに出る - 自然な日本語を書くAgent Skillと7モデル×406本の実測](https://zenn.dev/coji/articles/natural-japanese-ai-smell-lint)
+- [coji/natural-japanese: 仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。](https://github.com/coji/natural-japanese/tree/main)
+
+
 ### ax 
 
 Web ページを取得、確認、抽出するスキル
