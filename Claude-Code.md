@@ -1,6 +1,22 @@
 
 ## skills
 
+### japanese-tech-writing
+
+日本語の質を上げるスキル
+
+以下、Claude Code にお願いする。
+
+```
+下記の2つのスキルをグローバルにインストールしてください。
+https://gist.githubusercontent.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d/raw/209db7d6d19bc4727139844c0e8d786542e9ff68/SKILL.md
+https://gist.githubusercontent.com/k16shikano/eb2929f13ed19c97188393d297be8432/raw/a3b1e26beced71d582e13314fb6f5b179b023c76/SKILL.md
+```
+- [japanese-tech-writing/SKILL](https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d)
+- [cognitive-rhythm-writing/SKILL.md](https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432)
+- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#1-japanese-tech-writingcognitive-rhythm-writing)
+
+
 ### grilling
 
 設計を詰めるスキル
