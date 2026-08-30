@@ -1,6 +1,17 @@
 
 ## skills
 
+### find-skills
+
+スキルの検索、インストール用のスキル
+
+```
+npx skills add vercel-labs/skills --skill find-skills -g -a claude-code -y
+```
+
+- [vercel-labs/skills: The open agent skills tool - npx skills](https://github.com/vercel-labs/skills)
+
+
 ### context7
 
 新しいドキュメントを参照させるためのスキル
@@ -48,7 +59,7 @@ curl -fsSL https://ax.yusuke.run/install | sh
 
 スキルに追加
 ```
-npx skills add yusukebe/ax -g -a claude-code
+npx skills add yusukebe/ax -g -a claude-code -y
 ```
 
 - [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
@@ -76,7 +87,7 @@ https://gist.githubusercontent.com/k16shikano/eb2929f13ed19c97188393d297be8432/r
 設計を詰めるスキル
 
 ```
-npx skills add mattpocock/skills -g -a claude-code
+npx skills add mattpocock/skills --skill grilling -g -a claude-code -y
 ```
 
 上記、実行し grilling を選択してインストールする。
@@ -89,7 +100,7 @@ npx skills add mattpocock/skills -g -a claude-code
 git のガードレール
 
 ```
-npx skills add mattpocock/skills -g -a claude-code
+npx skills add mattpocock/skills --skill git-guardrails-claude-code -g -a claude-code -y
 ```
 
 上記、実行し git-guardrails-claude-code を選択してインストールする。
