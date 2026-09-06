@@ -127,3 +127,15 @@ npx skills add firecrawl/anydoc -g -a claude-code -y
 
 - [firecrawl/anydoc: Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.](https://github.com/firecrawl/anydoc)
 - [あらゆる文書をMarkdownにするanydocが良さげかも | kawarimidoll.com](https://kawarimidoll.com/posts/202608191/)
+
+### ponytail
+
+最小限のコードだけ書かせるスキル
+
+```
+/plugin marketplace add DietrichGebert/ponytail
+/plugin install ponytail@ponytail
+```
+
+- [DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.](https://github.com/DietrichGebert/ponytail)
+- [AIエージェントに最小限のコードだけ書かせるPonytailが良さげかも | kawarimidoll.com](https://kawarimidoll.com/posts/202606232/)
