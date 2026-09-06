@@ -116,3 +116,14 @@ claude plugin install eli5@claude-community
 ```
 - [【2026年8月版】ELI5とは？Claude CodeからELI5を使ってみた。難しい話を図で理解しよう！｜kazu@生成AI×教育 / 谷 一徳 | AI Academy / AI顧問](https://note.com/kazu_t/n/n34de0b43f0fa)
 - [AIに「中学生でもわかるように1枚のHTMLで図解して」が、複雑なコードを読む前の最良の準備運動かも](https://zenn.dev/yesodco/articles/ed0eb2f6b7621a)
+
+### anydoc
+
+多様な形式の文書ファイルをMarkdownに変換するスキル
+
+```
+npx skills add firecrawl/anydoc -g -a claude-code -y
+```
+
+- [firecrawl/anydoc: Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.](https://github.com/firecrawl/anydoc)
+- [あらゆる文書をMarkdownにするanydocが良さげかも | kawarimidoll.com](https://kawarimidoll.com/posts/202608191/)
