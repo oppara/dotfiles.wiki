@@ -104,3 +104,15 @@ npx skills add mattpocock/skills --skill git-guardrails-claude-code -g -a claude
 ```
 
 上記、実行し git-guardrails-claude-code を選択してインストールする。
+
+
+### eli5
+
+初心者向けに、難しい内容を「大きな図＋少ない文章」で直感的に説明するSkill
+
+```
+claude plugin marketplace add anthropics/claude-plugins-community
+claude plugin install eli5@claude-community
+```
+- [【2026年8月版】ELI5とは？Claude CodeからELI5を使ってみた。難しい話を図で理解しよう！｜kazu@生成AI×教育 / 谷 一徳 | AI Academy / AI顧問](https://note.com/kazu_t/n/n34de0b43f0fa)
+- [AIに「中学生でもわかるように1枚のHTMLで図解して」が、複雑なコードを読む前の最良の準備運動かも](https://zenn.dev/yesodco/articles/ed0eb2f6b7621a)
