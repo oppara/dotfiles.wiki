@@ -4,7 +4,7 @@
 /schedule every day at 8am: pingメッセージを送る
 ```
 
-## skills
+## plugins
 
 ### find-skills
 
@@ -155,3 +155,14 @@ claude plugin install genshijin@genshijin
 ```
 
 - [InterfaceX-co-jp/genshijin: genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超圧縮コミュニケーションスキル。caveman の日本語版をベースに、日本語特有の冗長表現に最適化。](https://github.com/interfacex-co-jp/genshijin)
+
+### dig
+
+深掘りインタビュー
+
+```
+/plugin marketplace add fumiya-kume/claude-code
+/plugin install dig@fumiya-kume/claude-code
+```
+
+- [claude-code/dig at master · fumiya-kume/claude-code](https://github.com/fumiya-kume/claude-code/tree/master/dig)
