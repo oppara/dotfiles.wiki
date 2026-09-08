@@ -1,3 +1,8 @@
+## tips
+
+```
+/schedule every day at 8am: pingメッセージを送る
+```
 
 ## skills
 
