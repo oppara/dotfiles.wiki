@@ -161,8 +161,8 @@ claude plugin install genshijin@genshijin
 深掘りインタビュー
 
 ```
-/plugin marketplace add fumiya-kume/claude-code
-/plugin install dig@fumiya-kume/claude-code
+claude plugin marketplace add fumiya-kume/claude-code
+claude plugin install dig@kuu-marketplace
 ```
 
 - [claude-code/dig at master · fumiya-kume/claude-code](https://github.com/fumiya-kume/claude-code/tree/master/dig)
