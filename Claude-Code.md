@@ -150,8 +150,8 @@ claude plugin install ponytail@ponytail
 トークン使用量を減らすスキル
 
 ```
-claude plugin marketplace add InterfaceX-co-jp/genshijin
-claude plugin install genshijin@InterfaceX-co-jp/genshijin
+claude plugin marketplace add https://github.com/interfacex-co-jp/genshijin.git
+claude plugin install genshijin@genshijin
 ```
 
 - [InterfaceX-co-jp/genshijin: genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超圧縮コミュニケーションスキル。caveman の日本語版をベースに、日本語特有の冗長表現に最適化。](https://github.com/interfacex-co-jp/genshijin)
