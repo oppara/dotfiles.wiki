@@ -166,3 +166,18 @@ claude plugin install genshijin@genshijin
 ```
 
 - [claude-code/dig at master · fumiya-kume/claude-code](https://github.com/fumiya-kume/claude-code/tree/master/dig)
+
+
+### superpowers
+
+1. 要件を対話でヒアリングして仕様を固める
+1. 実装計画を提示し、人間の承認を得てから着手する
+1. 実装前にテストを書く(TDDの強制)
+1. 「完了しました」と言う前にセルフレビューを2回走らせる
+
+```
+/plugin marketplace add obra/superpowers-marketplace
+/plugin install superpowers@superpowers-marketplace
+```
+
+- [obra/superpowers: An agentic skills framework & software development methodology that works.](https://github.com/obra/superpowers)
