@@ -144,3 +144,13 @@ claude plugin install ponytail@ponytail
 
 - [DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.](https://github.com/DietrichGebert/ponytail)
 - [AIエージェントに最小限のコードだけ書かせるPonytailが良さげかも | kawarimidoll.com](https://kawarimidoll.com/posts/202606232/)
+
+### genshijin
+
+トークン使用量を減らすスキル
+
+```
+/plugin install genshijin
+```
+
+- [InterfaceX-co-jp/genshijin: genshijin 原始人 🗿| Claude Code / Codex等AIエージェント 向け超圧縮コミュニケーションスキル。caveman の日本語版をベースに、日本語特有の冗長表現に最適化。](https://github.com/interfacex-co-jp/genshijin)
