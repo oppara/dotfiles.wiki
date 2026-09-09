@@ -1,8 +1,14 @@
 ## tips
 
 ```
-/schedule every day at 8am: pingメッセージを送る
+/schedule every day at 8am(JST): claud code にpingメッセージを送る
 ```
+
+- 名前: daily-ping
+- スケジュール: 毎日 JST 8:00 (= UTC 23:00前日) → cron 0 23 * * *
+- repo: なし
+- モデル: claude-sonnet-5
+- プロンプト: "This is a scheduled heartbeat/ping check. Reply with 'pong' to confirm the routine ran successfully."
 
 ## plugins
 
