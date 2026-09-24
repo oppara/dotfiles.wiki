@@ -18,7 +18,11 @@
 - メッセージ: "This is a scheduled heartbeat/ping check."
 - リポジトリ接続: なし
 - 次回実行: 2026-09-25T23:05 UTC(≒JST8:00)
-- URL: https://claude.ai/code/routines/trig_xxxxxxxxxxxxxxxxxxxxxxxx
+
+スケジュール確認
+```
+/schedule list
+```
 
 ## plugins
 
