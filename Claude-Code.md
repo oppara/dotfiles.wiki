@@ -1,14 +1,24 @@
 ## tips
 
+### 既存のプロンプトから「古いモデル向けに書かれた不要な指示」を見つけて取り除く
+
+```
+/claude-api prompt-audit
+```
+
+### ルーティン作成
+
 ```
 /schedule every day at 8am(JST): claud code にpingメッセージを送る
 ```
 
 - 名前: daily-ping
-- スケジュール: 毎日 JST 8:00 (= UTC 23:00前日) → cron 0 23 * * *
-- repo: なし
-- モデル: claude-sonnet-5
-- プロンプト: "This is a scheduled heartbeat/ping check. Reply with 'pong' to confirm the routine ran successfully."
+- スケジュール: 毎日23:00 UTC = JST 8:00
+- モデル: claude-haiku-4-5-20251001
+- メッセージ: "This is a scheduled heartbeat/ping check."
+- リポジトリ接続: なし
+- 次回実行: 2026-09-25T23:05 UTC(≒JST8:00)
+- URL: https://claude.ai/code/routines/trig_018BVRDnW6uSyz8QemAre818
 
 ## plugins
 
