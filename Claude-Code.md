@@ -210,3 +210,15 @@ claude plugin install dig@kuu-marketplace
 ```
 
 - [obra/superpowers: An agentic skills framework & software development methodology that works.](https://github.com/obra/superpowers)
+
+### aws-drawio-diagram
+
+AWS の構成図を draw.io の形式（.drawio）で描かせる
+
+```
+/plugin marketplace add sagochiko/aws-drawio-diagram-skill
+/plugin install aws-drawio-diagram@aws-drawio-diagram-skill
+```
+
+
+[sagochiko/aws-drawio-diagram-skill: AWS の構成図を draw.io の形式で描く Claude Code の Skill](https://github.com/sagochiko/aws-drawio-diagram-skill/tree/main)
