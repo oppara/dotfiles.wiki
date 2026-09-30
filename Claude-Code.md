@@ -66,33 +66,7 @@ npx ctx7 --help
 
 - [AI-Slopな日本語を構造レベルで読みやすくするSkill『yomiyasu（よみやす）』を作りました](https://zenn.dev/algoartis/articles/0b1c731881b25c)
 
-### natural-japanese
 
-自然な日本語に直すスキル
-
-```
-/plugin marketplace add coji/natural-japanese
-/plugin install natural-japanese@natural-japanese
-```
-
-or
-
-```
-npx skills add coji/natural-japanese -g -a claude-code
-```
-
-- [AI臭は語彙よりリズムに出る - 自然な日本語を書くAgent Skillと7モデル×406本の実測](https://zenn.dev/coji/articles/natural-japanese-ai-smell-lint)
-- [coji/natural-japanese: 仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。](https://github.com/coji/natural-japanese/tree/main)
-
-### stop-ai-slop-jp
-
-日本語の文章からAI臭を取り除くためのスキル
-
-```
-git clone https://github.com/iKora128/stop-ai-slop-jp ~/.claude/skills/stop-ai-slop-jp
-```
-
-- [stop-ai-slop-jp](https://github.com/iKora128/stop-ai-slop-jp)
 
 ### ax 
 
@@ -238,3 +212,31 @@ https://gist.githubusercontent.com/k16shikano/eb2929f13ed19c97188393d297be8432/r
 - [japanese-tech-writing/SKILL](https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d)
 - [cognitive-rhythm-writing/SKILL.md](https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432)
 - [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#1-japanese-tech-writingcognitive-rhythm-writing)
+
+### natural-japanese
+
+自然な日本語に直すスキル
+
+```
+/plugin marketplace add coji/natural-japanese
+/plugin install natural-japanese@natural-japanese
+```
+
+or
+
+```
+npx skills add coji/natural-japanese -g -a claude-code
+```
+
+- [AI臭は語彙よりリズムに出る - 自然な日本語を書くAgent Skillと7モデル×406本の実測](https://zenn.dev/coji/articles/natural-japanese-ai-smell-lint)
+- [coji/natural-japanese: 仕事の日本語を、読みやすくわかりやすく書く・直すための Agent Skill です。](https://github.com/coji/natural-japanese/tree/main)
+
+### stop-ai-slop-jp
+
+日本語の文章からAI臭を取り除くためのスキル
+
+```
+git clone https://github.com/iKora128/stop-ai-slop-jp ~/.claude/skills/stop-ai-slop-jp
+```
+
+- [stop-ai-slop-jp](https://github.com/iKora128/stop-ai-slop-jp)
