@@ -54,6 +54,18 @@ npx ctx7 --help
 
 - [upstash/context7: Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors](https://github.com/upstash/context7)
 
+
+### yomiyasu
+
+人間が読みやすく情報密度の高い日本語へ推敲するためのスキル
+
+```
+/plugin marketplace add nanaism/yomiyasu
+/plugin install yomiyasu@yomiyasu
+```
+
+- [AI-Slopな日本語を構造レベルで読みやすくするSkill『yomiyasu（よみやす）』を作りました](https://zenn.dev/algoartis/articles/0b1c731881b25c)
+
 ### natural-japanese
 
 自然な日本語に直すスキル
