@@ -68,27 +68,6 @@ npx ctx7 --help
 
 
 
-### ax 
-
-Web ページを取得、確認、抽出するスキル
-
-ax をインストール
-```
-curl -fsSL https://ax.yusuke.run/install | sh
-```
-
-スキルに追加
-```
-npx skills add yusukebe/ax -g -a claude-code -y
-```
-
-- [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
-- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
-
-
-
-
-
 ### grilling
 
 設計を詰めるスキル
@@ -197,6 +176,14 @@ AWS の構成図を draw.io の形式（.drawio）で描かせる
 [sagochiko/aws-drawio-diagram-skill: AWS の構成図を draw.io の形式で描く Claude Code の Skill](https://github.com/sagochiko/aws-drawio-diagram-skill/tree/main)
 
 ## agent-skills-nix で管理
+
+### ax 
+
+Web ページを取得、確認、抽出するスキル
+
+- [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
+- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
+
 
 ## unused plugins
 
