@@ -26,6 +26,13 @@
 
 ## plugins
 
+プラグインの更新
+
+```
+claude plugin marketplace update
+claude plugin update <plugin>@<marketplace>
+```
+
 ### find-skills
 
 スキルの検索、インストール用のスキル
