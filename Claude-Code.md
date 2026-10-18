@@ -196,6 +196,8 @@ AWS の構成図を draw.io の形式（.drawio）で描かせる
 
 [sagochiko/aws-drawio-diagram-skill: AWS の構成図を draw.io の形式で描く Claude Code の Skill](https://github.com/sagochiko/aws-drawio-diagram-skill/tree/main)
 
+## agent-skills-nix で管理
+
 ## unused plugins
 
 ### japanese-tech-writing
