@@ -55,11 +55,35 @@ npx ctx7 --help
 - [upstash/context7: Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors](https://github.com/upstash/context7)
 
 
+### yomiyasu
+
+人間が読みやすく情報密度の高い日本語へ推敲するためのスキル
+
+```
+/plugin marketplace add nanaism/yomiyasu
+/plugin install yomiyasu@yomiyasu
+```
+
+- [AI-Slopな日本語を構造レベルで読みやすくするSkill『yomiyasu（よみやす）』を作りました](https://zenn.dev/algoartis/articles/0b1c731881b25c)
 
 
 
+### ax 
 
+Web ページを取得、確認、抽出するスキル
 
+ax をインストール
+```
+curl -fsSL https://ax.yusuke.run/install | sh
+```
+
+スキルに追加
+```
+npx skills add yusukebe/ax -g -a claude-code -y
+```
+
+- [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
+- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
 
 
 
@@ -171,24 +195,6 @@ AWS の構成図を draw.io の形式（.drawio）で描かせる
 
 
 [sagochiko/aws-drawio-diagram-skill: AWS の構成図を draw.io の形式で描く Claude Code の Skill](https://github.com/sagochiko/aws-drawio-diagram-skill/tree/main)
-
-
-## [agent-skills-nix](https://github.com/Kyure-A/agent-skills-nix) 管理に移行したスキル
-
-### yomiyasu
-
-人間が読みやすく情報密度の高い日本語へ推敲するためのスキル
-
-- [AI-Slopな日本語を構造レベルで読みやすくするSkill『yomiyasu（よみやす）』を作りました](https://zenn.dev/algoartis/articles/0b1c731881b25c)
-
-
-### ax 
-
-Web ページを取得、確認、抽出するスキル
-
-- [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
-- [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
-
 
 ## unused plugins
 
