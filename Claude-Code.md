@@ -37,22 +37,6 @@ npx skills add vercel-labs/skills --skill find-skills -g -a claude-code -y
 - [vercel-labs/skills: The open agent skills tool - npx skills](https://github.com/vercel-labs/skills)
 
 
-### context7
-
-新しいドキュメントを参照させるためのスキル
-
-```
-npx ctx7 setup
-```
-
-CLI + Skills をインストールする。
-
-ヘルプ
-```
-npx ctx7 --help
-```
-
-- [upstash/context7: Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors](https://github.com/upstash/context7)
 
 
 
@@ -188,6 +172,13 @@ Web ページを取得、確認、抽出するスキル
 
 - [yusukebe/ax: The AI-era curl](https://github.com/yusukebe/ax)
 - [AIを使っているなら全員入れるべきAgent Skill 4選【ChatGPT / Codex / Claude Code】 | セカヤサAIブログ](https://ai.itokoba.com/archives/861/#4-webax)
+
+### context7
+
+新しいドキュメントを参照させるためのスキル
+
+- [upstash/context7: Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors](https://github.com/upstash/context7)
+
 
 
 ## unused plugins
